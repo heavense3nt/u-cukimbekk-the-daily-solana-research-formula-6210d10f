@@ -8,9 +8,9 @@ make.fun entry #499 — a practical AI workflow formula for automating daily
 Solana market research and alerting, written by a small deterministic engine
 (see `main.ts`).
 
-## Final entry text (576 characters)
+## Final entry text (572 characters)
 
-> SOL DAILY LOOP — 06:00 UTC cron (GitHub Actions). 1) PULL: Birdeye price+volume, Helius webhooks (whale wallets, new mints), Solscan TVL/fees, Santiment social volume, Dune #sol-flows. 2) SCORE: 24h price move >8% + volume >3x 30d avg + whale net inflow >500 SOL = WATCH; any 2 signals = ACT. 3) FILTER: skip <$50k liquidity, <100 holders, wash-trade patterns. 4) ALERT: Telegram #watch digest 18:00; #act instant, max 3/day, 6h dedup key token+signal. 5) FAIL-SAFE: Helius 429 backoff 60s x3; missing feed uses last-good + flag; cost cap $5/day; quiet Sunday runs 12:00 only.
+> SOL DAILY LOOP — 06:00 UTC cron (GitHub Actions). 1) PULL: Birdeye price+volume, Helius webhooks (whale wallets, new mints), Solscan TVL/fees, Santiment social volume, Dune #sol-flows. 2) SCORE: 24h move >8% + volume >3x 30d avg + whale net inflow >500 SOL = WATCH; any 2 within 6h = ACT. 3) FILTER: skip <$50k liquidity, <100 holders, wash-trade patterns. 4) ALERT: Telegram #watch digest 18:00; #act instant, max 3/day, 6h dedup key token+signal. 5) FAIL-SAFE: Helius 429 backoff 60s x3; missing feed uses last-good + flag; cost cap $5/day; quiet Sunday runs 12:00 only.
 
 ## How to run
 
@@ -43,9 +43,9 @@ and written to `entry.txt`. The run is fully deterministic: two runs produce
 byte-identical output.
 
 - Winner: `dense-loop` (score 67)
-- Entry: 576 characters / 578 bytes — passes the 1–600 character gate
+- Entry: 572 characters / 574 bytes — passes the 1–600 character gate
 - SHA-256 of `entry.txt` (identical across 2 runs):
-  `94fecee0a604dcf26a3eba16b19d581c8eb4906f36076dc434238a6efe831fd3`
+  `6be3e3e188fd7bd12701a0a1e9d86f3d7226c21754ad29cff5b5494f2de13a4a`
 
 ## License
 

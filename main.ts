@@ -19,7 +19,7 @@ const CANDIDATES: { id: string; text: string }[] = [
   {
     id: "dense-loop",
     text:
-      "SOL DAILY LOOP — 06:00 UTC cron (GitHub Actions). 1) PULL: Birdeye price+volume, Helius webhooks (whale wallets, new mints), Solscan TVL/fees, Santiment social volume, Dune #sol-flows. 2) SCORE: 24h price move >8% + volume >3x 30d avg + whale net inflow >500 SOL = WATCH; any 2 signals = ACT. 3) FILTER: skip <$50k liquidity, <100 holders, wash-trade patterns. 4) ALERT: Telegram #watch digest 18:00; #act instant, max 3/day, 6h dedup key token+signal. 5) FAIL-SAFE: Helius 429 backoff 60s x3; missing feed uses last-good + flag; cost cap $5/day; quiet Sunday runs 12:00 only.",
+      "SOL DAILY LOOP — 06:00 UTC cron (GitHub Actions). 1) PULL: Birdeye price+volume, Helius webhooks (whale wallets, new mints), Solscan TVL/fees, Santiment social volume, Dune #sol-flows. 2) SCORE: 24h move >8% + volume >3x 30d avg + whale net inflow >500 SOL = WATCH; any 2 within 6h = ACT. 3) FILTER: skip <$50k liquidity, <100 holders, wash-trade patterns. 4) ALERT: Telegram #watch digest 18:00; #act instant, max 3/day, 6h dedup key token+signal. 5) FAIL-SAFE: Helius 429 backoff 60s x3; missing feed uses last-good + flag; cost cap $5/day; quiet Sunday runs 12:00 only.",
   },
   {
     id: "light-loop",
